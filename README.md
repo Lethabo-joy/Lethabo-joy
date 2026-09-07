@@ -14,11 +14,11 @@ Databases: SQL Server • SQLite
 
 Tools: Git • GitHub • Visual Studio • VS Code • Postman
 
+
 🚀 What I'm currently working on
 Madiba Transit : 
 
 A collaborative university shuttle management system designed to improve how students access shuttle information and services.
-
 My contributions focus on the student mobile experience and supporting backend functionality, including:
 
 Student authentication
@@ -32,7 +32,6 @@ REST API integration
 Tech: React Native • Expo • C# • ASP.NET Core • Entity Framework Core • SQL
 
 📚 Currently Learning
-
 I'm currently strengthening my skills in:
 
 C# and .NET development
