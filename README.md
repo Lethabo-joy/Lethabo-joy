@@ -32,6 +32,7 @@ REST API integration
 Tech: React Native • Expo • C# • ASP.NET Core • Entity Framework Core • SQL
 
 📚 Currently Learning
+
 I'm currently strengthening my skills in:
 
 C# and .NET development
