@@ -4,7 +4,7 @@ I'm a final-year IT student and aspiring software developer with an interest in 
 
 I enjoy working across backend, mobile and database development, and I'm continuously developing my skills through academic and collaborative projects.
 
-🛠️ Tech Stack
+🛠️ **Tech Stack**
 
 Languages: C# • Python • Java • JavaScript • SQL
 
@@ -15,8 +15,8 @@ Databases: SQL Server • SQLite
 Tools: Git • GitHub • Visual Studio • VS Code • Postman
 
 
-🚀 What I'm currently working on
-Madiba Transit : 
+🚀 **What I'm currently working on
+Madiba Transit :**
 
 A collaborative university shuttle management system designed to improve how students access shuttle information and services.
 My contributions focus on the student mobile experience and supporting backend functionality, including:
@@ -31,7 +31,7 @@ REST API integration
 
 Tech: React Native • Expo • C# • ASP.NET Core • Entity Framework Core • SQL
 
-📚 Currently Learning
+**📚 Currently Learning**
 
 I'm currently strengthening my skills in:
 
@@ -42,6 +42,6 @@ Mobile application development
 Software architecture and design patterns
 Git-based team development
 
-🎯 Interests
+🎯 **Interests**
 
 Software Development • Backend Development • Mobile Development • Databases • Problem Solving
