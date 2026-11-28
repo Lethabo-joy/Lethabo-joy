@@ -15,8 +15,9 @@ Databases: SQL Server • SQLite
 Tools: Git • GitHub • Visual Studio • VS Code • Postman
 
 
-🚀 **What I'm currently working on
-Madiba Transit :**
+🚀 **Projects:**
+
+Madiba Transit :
 
 A collaborative university shuttle management system designed to improve how students access shuttle information and services.
 My contributions focus on the student mobile experience and supporting backend functionality, including:
